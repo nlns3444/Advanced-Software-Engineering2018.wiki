@@ -7,4 +7,6 @@ Welcome to the Advanced-Software-Engineering2018 wiki!
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/ICP1/Documentation/zenhub.png)
 
+![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/ICP1/Documentation/webstrom.png)
+
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/ICP1/Documentation/android%20studio.png)
