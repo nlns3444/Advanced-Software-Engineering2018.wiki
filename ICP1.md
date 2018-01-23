@@ -22,7 +22,7 @@ installed below softwares
 
 screenshots
 
-
+![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/ICP1/Documentation/github%20local.png)
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/ICP1/Documentation/gtihub%20remote.png)
 
