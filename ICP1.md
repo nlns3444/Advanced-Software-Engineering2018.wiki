@@ -11,14 +11,15 @@ ICP team ID:6-2
 the summary of the lab assignment 1 is:
 
 installed below softwares
-*Github desktop and Gitshell
-*zen hub plugin
-*creately account
-*web storm
-*android studio
-*Brackets
-*Ionic cli
-*node and npm
+
+* Github desktop and Gitshell
+* zen hub plugin
+* creately account
+* web storm
+* android studio
+* Brackets
+* Ionic cli
+* node and npm
 
 screenshots
 
