@@ -5,7 +5,7 @@ class id:23
 
 member 2:sireesha pandala
 class id:24
-
+wiki link:https://github.com/SireeshaPandala/ASE/wiki
 ICP team ID:6-2
 
 the summary of the lab assignment 1 is:
