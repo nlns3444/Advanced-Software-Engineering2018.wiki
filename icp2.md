@@ -1,6 +1,11 @@
-
+this is the  API we used to develop the application
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.18.32%20AM.png)
+OpenWeatherMap is an online service that provides weather data, including current weather data, forecasts, and historical data to the developers of web services and mobile applications. For data sources, it utilizes meteorological broadcast services, raw data from airport weather stations, raw data from radar stations, and raw data from other official weather stations. All data is processed by OpenWeatherMap in a way that it attempts to provide accurate online weather forecast data and weather maps, such as those for clouds or precipitation. Beyond that, the service is focused on the social aspect by involving weather station owners in connecting to the service and thereby increasing weather data accuracy
+
+
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.12.40%20AM.png)
+
+
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.11.57%20AM.png)
 
