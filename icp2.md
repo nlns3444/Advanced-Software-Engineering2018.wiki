@@ -4,10 +4,12 @@ OpenWeatherMap is an online service that provides weather data, including curren
 
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.12.40%20AM.png)
-
+the above screenshot is the snippet of the css code that we used to develop the application
 
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.11.57%20AM.png)
+
+
 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-27%20at%2010.07.11%20AM.png)
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/Icp2/doccumentation/Screen%20Shot%202018-01-25%20at%2011.49.47%20PM.png)
