@@ -1,11 +1,14 @@
 
 
-member 1:nukala lakshmi naga sai sandeep class id:23
+member 1:nukala lakshmi naga sai sandeep 
+class id:23
 
-member 2:sireesha pandala class id:24
-wiki link:
+member 2:sireesha pandala 
+class id:24
+
+wiki link:https://github.com/SireeshaPandala/ICP2/wiki
+
 the summary of this assignment is:
-
 developing weather application using bootstrap in a single frame, the application has two fields one takes the city name and the other one takes state name and it displays the temperature, wind, and type of the weather
 
 this is the  API we used to develop the application
