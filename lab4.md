@@ -1,1 +1,0 @@
-### ![](https://github.com/nlns3444/cs5551_6-2_lab-assignments/blob/master/doccumentation/contributors%20chart.png)
