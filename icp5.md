@@ -11,7 +11,6 @@ Wiki link:
 ICP team ID: 6-2
 
 The Summary of the ICP 4 is:
-
                            Modify the MyMapsActivity class to display user’s current location with a marker on the map in an android application
 
 
@@ -70,7 +69,6 @@ The Summary of the ICP 4 is:
 
 
  step 10:
-
            we need to zoom in to see the precise location of the user, when we see the location, the marker will pop up exactly where the user is at the location
 
 
