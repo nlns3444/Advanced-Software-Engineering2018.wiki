@@ -6,7 +6,7 @@ Member 2 Name: sireesha pandala
 
 Class id: 24
 
-Wiki link: 
+Wiki link:https://github.com/SireeshaPandala/ASE/wiki/ICP-5 
 
 ICP team ID: 6-2
 
