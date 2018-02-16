@@ -76,6 +76,10 @@ The Summary of the ICP 4 is:
 
 
 
+## REFERENCE:
 
+1.https://www.google.com/search?q=Google+map+developer&oq=Google+map+developer&aqs=chrome..69i57j69i60l3j0l2.8212j1j7&sourceid=chrome&ie=UTF-8
+
+2.https://discuss.codecademy.com/t/how-to-dynamically-get-the-marker-location-in-google-map/187405
                             
                             
