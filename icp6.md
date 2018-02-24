@@ -134,5 +134,13 @@ after the login page pops up we can see a signup button there, when we hit that 
 ![](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/icp6/doccumentation/Screen%20Shot%202018-02-23%20at%203.55.06%20PM.png)
 
 
+REFERENCE:
+
+Framework Documentation:https://ionicframework.com/docs/intro/tutorial/
+
+Ionic-1 Tutorials:https://www.youtube.com/watch?v=0jamhGf-8ww&list=PLYxzS__5yYQljbuGjaeugpqs9U07gS5P5&index=1
+
+
+
 
 
