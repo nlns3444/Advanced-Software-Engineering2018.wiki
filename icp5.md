@@ -10,7 +10,7 @@ Wiki link:https://github.com/SireeshaPandala/ASE/wiki/ICP-5
 
 ICP team ID: 6-2
 
-The Summary of the ICP 4 is:
+The Summary of the ICP 5 is:
                            Modify the MyMapsActivity class to display user’s current location with a marker on the map in an android application
 
 
