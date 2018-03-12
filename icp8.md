@@ -26,6 +26,13 @@ REST calling is on the server side and parsed the data to the front end
 
 ![server](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/icp%208/icp%208/documentation/server.PNG)
 
+
+after the coding part is done 
+
+1.Run server.js by giving a port number.Here I used port number 63342, so run http://127.0.0.1:63342/
+
+2.After running server to display the Html page run http://127.0.0.1:63342/ by adding the respective html file.
+
 Enter the month number and date to know the facts
 
 ![page](https://github.com/nlns3444/Advanced-Software-Engineering2018/blob/master/icp%208/icp%208/documentation/html%20page.PNG)
